@@ -1,0 +1,8 @@
+Python==3.13.18
+pandas==2.2.3
+NumPy==2.4.6
+scikit-learn==1.6.1
+XGBoost==3.4.1
+SciPy==1.16.3
+Matplotlib==3.10.0
+joblib==1.6.0

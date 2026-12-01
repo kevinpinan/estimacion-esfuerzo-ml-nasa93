@@ -1,0 +1,6 @@
+Modelo,Mediana MRE modelo (%),Mediana MRE COCOMO (%),n,W,Z,r (tamaño del efecto),p-valor,¿Diferencia significativa?,p ajustado (Holm)
+Regresión lineal múltiple,25.1,25.93,93,2170.0,-0.059,0.006,0.9526,No,0.9526
+SVR,21.76,25.93,93,1949.0,-0.906,0.094,0.3648,No,0.7296
+Árbol de decisión,47.12,25.93,93,1189.0,-3.818,0.396,0.0001,Sí,0.0005
+Bosque aleatorio,33.57,25.93,93,1808.0,-1.446,0.15,0.1481,No,0.5924
+XGBoost,30.06,25.93,93,1847.0,-1.297,0.134,0.1946,No,0.5924
